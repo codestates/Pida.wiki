@@ -1,1 +1,6 @@
-Welcome to the im37project03 wiki!
+LOGO
+
+ABOUT
+나, 너 우리의 플랜테리어 기록 공간, “피다". 멋진 인테리어를 위한 반려식물 추천 서비스입니다. 
+
+기획 의도
