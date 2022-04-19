@@ -2,7 +2,7 @@
   - [서비스 설명](https://github.com/codestates/Pida/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%84%A4%EB%AA%85)
 - 팀
   - [Team Introduction](https://github.com/codestates/Pida/wiki/Team-Introduction)
-  - [TeamRule](https://github.com/codestates/errorLog/wiki/Team-Rule)
+  - [Team Rule](https://github.com/codestates/Pida/wiki/Team-Rule)
 - 기획
   - [Requirements](https://github.com/codestates/errorLog/wiki/Requirments)
   - [DB Schema](https://github.com/codestates/Pida/wiki/DB-Schema)
