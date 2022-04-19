@@ -1,5 +1,5 @@
 - 홈
-  - [서비스 설명](https://github.com/codestates/errorLog/wiki#%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%84%A4%EB%AA%85)
+  - [서비스 설명](https://github.com/codestates/Pida/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%84%A4%EB%AA%85)
 - 팀
   - [WorkLog](https://github.com/codestates/errorLog/wiki/WorkLog)
   - [TeamRule](https://github.com/codestates/errorLog/wiki/Team-Rule)
