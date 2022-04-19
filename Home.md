@@ -1,6 +1,6 @@
 # 프로젝트 소개
 ## LOGO
-<br/><br/><br/>
+![image](https://user-images.githubusercontent.com/55533303/164037728-2fc656f2-0853-4499-8b58-6aa26336342f.png)
 
 ## ABOUT
 나, 너 우리의 플랜테리어 기록 공간, “피다" <br/>
