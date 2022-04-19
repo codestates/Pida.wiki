@@ -6,7 +6,7 @@
 - 기획
   - [Requirements](https://github.com/codestates/errorLog/wiki/Requirments)
   - [DB Schema](https://github.com/codestates/Pida/wiki/DB-Schema)
-  - [WireFrame](https://github.com/codestates/Pida/wiki)
+  - [WireFrame](https://github.com/codestates/Pida/wiki/Wireframe)
   - [API](https://app.swaggerhub.com/apis/wlgns1501/DebugNote/1.0.0#/default/post_boards__id__bookmarks)
   - [API NOTION](https://sponge-handbell-9a2.notion.site/c877fb0c9aec414bb568b4611fd0a999?v=e0086c9e0b5340e89c359fb5ea7d0abf)
 - 기술 스택
