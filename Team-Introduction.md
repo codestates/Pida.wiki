@@ -3,10 +3,10 @@
   <summary>김수현</summary>
 
 <details>
-  <summary></summary>
+  <summary>ㅇㅇㅇ</summary>
 
 <details>
-  <summary></summary>
+  <summary>ㅇㅇㅇ</summary>
 
 <details>
-  <summary></summary>
+  <summary>ㅇㅇㅇ</summary>
