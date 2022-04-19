@@ -1,3 +1,6 @@
+[와이어프레임 링크](https://www.figma.com/file/pFohyDoiOzJl8mZ8PIROkF/Pida?node-id=0%3A1)
+
+
 # 로그인 전 메인페이지
 ![로그인 전 메인페이지](https://user-images.githubusercontent.com/55533303/164025463-c18e7172-01d7-425b-83b1-4c9498d7144e.png)
 
