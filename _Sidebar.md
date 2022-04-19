@@ -1,4 +1,4 @@
-- 홈
+- [홈](https://github.com/codestates/Pida/wiki)
 - 팀
   - [Team Introduction](https://github.com/codestates/Pida/wiki/Team-Introduction)
   - [Team Rule](https://github.com/codestates/Pida/wiki/Team-Rule)
