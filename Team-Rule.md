@@ -54,6 +54,18 @@
 4. 제목 끝에 `.` 는 금지.
 5. 제목은 명령법(imperative mood)으로 작성.
 6. 본문은 `무엇`을, `왜` 변경했는지에 주안.
+7. Type Commit
+
+|Type    |Description    |Note    |
+|:--|:--|:--|
+|FIX    |올바르지 않은 동작을 수정    |
+|ADD    |코드나 테스트, 예제, 문서 등의 추가    |대규모 수정이라면 IMPLEMENT    |
+|REMOVE    |코드의 삭제|
+|USE    |특별히 무언가를 사용해 구현    |
+|REFACTOR    |코드 리팩터링    |
+|IMPROVE    |호환성, 테스트 커버리지, 성능, 검증 기능, 접근성 등 향상    |
+|REVISE    |문서의 개정    |
+|RENAME    |폴더, 파일, 함수, 변수 이름 변경||
 
 <BR>
 
@@ -67,6 +79,19 @@
 2. 오직 single quote만 사용, 템플릿 리터럴(``)을 사용합니다. 표현식 삽입법은 사용하지 않습니다.
 3. var 는 사용하지 않습니다.
 4. 키워드 다음엔 스페이스 하나를 띄워주세요. 
+
+>> 코드 스타일 e.g.
+```
+{
+  "tabWidth": 2,
+  "endOfLine": "lf",
+  "arrowParens": "avoid",
+  "singleQuote": true,
+  "semi": true,
+  "trailingComma": "all",
+  "printWidth": 80
+}
+```
 
 <br>
 
