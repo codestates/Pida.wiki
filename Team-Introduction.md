@@ -41,3 +41,5 @@
 <div>Position: Front-end </div>
 <div>Contributions: </div>
 </details>
+
+* 기여도에서 중요한 부분을 위로
