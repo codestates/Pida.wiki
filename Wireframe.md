@@ -11,7 +11,7 @@
 ![로그인](https://user-images.githubusercontent.com/55533303/164025894-48ca97b2-e57c-4661-8ff6-dcc6fd579f71.png)
 
 # 로그인 후 메인페이지
-![로그인 후 메인페이지](https://user-images.githubusercontent.com/55533303/164025500-1cb6a532-9e14-444c-97c8-1567351fc71d.png)
+![로그인 후 메인페이지](https://user-images.githubusercontent.com/55533303/164188287-40a268b4-efac-477f-81b5-4db5da1438bc.png)
 
 # 검색 결과 페이지
 ![검색 결과 페이지](https://user-images.githubusercontent.com/55533303/164026633-e824a753-1373-4ef8-a6eb-9d05c7298516.png)
