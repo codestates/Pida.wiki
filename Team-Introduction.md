@@ -4,13 +4,13 @@
 </details>
 
 <details>
-  <summary>ㅇㅇㅇ</summary>
+  <summary>강형석</summary>
 </details>
 
 <details>
-  <summary>ㅇㅇㅇ</summary>
+  <summary>김수하</summary>
 </details>
 
 <details>
-  <summary>ㅇㅇㅇ</summary>
+  <summary>장유리</summary>
 </details>
