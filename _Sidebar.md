@@ -11,4 +11,4 @@
   - [Final App View](https://github.com/codestates/Pida/wiki/Final-App-View)
 - 기술 스택
   - [Stack](https://github.com/codestates/Pida/wiki/Stack)
-- [System Architecture]()
+- [System Architecture](https://github.com/codestates/Pida/wiki/System-Architecture)
