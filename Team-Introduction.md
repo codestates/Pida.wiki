@@ -8,10 +8,11 @@
 <div>Position: Back-end</div>
 <div>Contributions: </div>
 <ul>
-  <li>DB schema 작성</li>
+  <li>DB schema,table 작성</li>
   <li>EC2, RDS 연동 및 배포</li>
   <li>인증 관련 로직 작성</li>
   <li>식물 상세정보 페이지 관련 로직 작성</li>
+  <li>사진 업로드 관련 로직 작성</li>
 </ul>
 </details>
 
@@ -23,11 +24,12 @@
 <div>Position: Back-end</div>
 <div>Contributions: </div>
 <ul>
-  <li>DB schema 작성</li>
+  <li>DB schema,table 작성</li>
   <li>EC2, RDS 연동 및 배포</li>
   <li>인증 관련 로직 작성</li>
   <li>마이페이지 내가 좋아요한 식물 사진 모아보기 로직 작성</li>
-  <li>마이페이지 내가 좋아요한 식물 사진 모아보기 로직 작성</li>
+  <li>마이페이지 내가 업로드한 식물 사진 모아보기 로직 작성</li>
+  <li>사진 업로드 관련 로직 작성</li>
 </ul>
 </details>
 
