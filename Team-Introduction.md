@@ -42,4 +42,4 @@
 <div>Contributions: </div>
 </details>
 
-* 기여도에서 중요한 부분을 위로
+* 기여도에서 중요한 부분을 위에 작성하기
