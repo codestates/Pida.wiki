@@ -1,7 +1,7 @@
 [와이어프레임 링크](https://www.figma.com/file/pFohyDoiOzJl8mZ8PIROkF/Pida?node-id=0%3A1)
 
 
-# 로그인 전 메인페이지
+# 로그인 전 홈 페이지
 ![로그인 전 메인페이지](https://user-images.githubusercontent.com/55533303/164188759-97b96143-3480-411f-8f80-18347b180da0.png)
 
 # 회원가입
@@ -10,7 +10,7 @@
 # 로그인
 ![로그인](https://user-images.githubusercontent.com/55533303/164025894-48ca97b2-e57c-4661-8ff6-dcc6fd579f71.png)
 
-# 로그인 후 메인페이지
+# 로그인 후 홈 페이지
 ![로그인 후 메인페이지](https://user-images.githubusercontent.com/55533303/164188287-40a268b4-efac-477f-81b5-4db5da1438bc.png)
 
 # 검색 결과 페이지
