@@ -10,7 +10,7 @@
   - [API NOTION](https://sponge-handbell-9a2.notion.site/c877fb0c9aec414bb568b4611fd0a999?v=e0086c9e0b5340e89c359fb5ea7d0abf)
 
 - 기술 스택
-  - [Tech Stack](https://github.com/codestates/Pida/wiki/Stack)
+  - [Tech Stack](https://github.com/codestates/Pida/wiki/Tech-Stack)
 - [System Architecture](https://github.com/codestates/Pida/wiki/System-Architecture)
 
 - [Final App View](https://github.com/codestates/Pida/wiki/Final-App-View)
