@@ -2,7 +2,7 @@
 
 
 # 로그인 전 메인페이지
-![로그인 전 메인페이지](https://user-images.githubusercontent.com/55533303/164025463-c18e7172-01d7-425b-83b1-4c9498d7144e.png)
+![로그인 전 메인페이지](https://user-images.githubusercontent.com/55533303/164188759-97b96143-3480-411f-8f80-18347b180da0.png)
 
 # 회원가입
 ![회원가입](https://user-images.githubusercontent.com/55533303/164025771-1963e4c5-72d5-4dd6-ae26-b642ebefa89e.png)
