@@ -69,10 +69,6 @@
 
 <BR>
 
-> #### Lint RULES
-
-- [semistandard 준수 (링크)](https://standardjs.com/rules.html)
-
 >> 주요 규칙
 
 1. 탭 사용(간격 2칸), space X
