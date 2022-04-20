@@ -54,7 +54,7 @@
 4. 제목 끝에 `.` 는 금지.
 5. 제목은 명령법(imperative mood)으로 작성.
 6. 본문은 `무엇`을, `왜` 변경했는지에 주안.
-7. Type Commit
+7. Commit Type 
 
 |Type    |Description    |Note    |
 |:--|:--|:--|
@@ -81,7 +81,7 @@
 4. 키워드 다음엔 스페이스 하나를 띄워주세요. 
 
 >> 코드 스타일 e.g.
-```
+```prettier
 {
   "tabWidth": 2,
   "endOfLine": "lf",
