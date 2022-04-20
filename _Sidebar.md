@@ -3,7 +3,7 @@
   - [Team Introduction](https://github.com/codestates/Pida/wiki/Team-Introduction)
   - [Team Rule](https://github.com/codestates/Pida/wiki/Team-Rule)
 - 기획
-  - [Requirements](https://github.com/codestates/errorLog/wiki/Requirments)
+  - [Requirements](https://github.com/codestates/Pida/wiki/Requirements)
   - [DB Schema](https://github.com/codestates/Pida/wiki/DB-Schema)
   - [WireFrame](https://github.com/codestates/Pida/wiki/Wireframe)
   - [API](https://app.swaggerhub.com/apis/wlgns1501/DebugNote/1.0.0#/default/post_boards__id__bookmarks)
