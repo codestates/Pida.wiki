@@ -2,7 +2,7 @@
 배포링크자리
 
 ## LOGO
-![image](https://user-images.githubusercontent.com/55533303/164037728-2fc656f2-0853-4499-8b58-6aa26336342f.png)
+![image](https://user-images.githubusercontent.com/55533303/164128477-41025598-1f79-419e-b011-7a28ead108c7.png)
 
 ## ABOUT
 나, 너 우리의 플랜테리어 기록 공간, “피다" <br/>
