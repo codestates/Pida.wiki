@@ -1,1 +1,2 @@
 ![기술스택](https://cdn.discordapp.com/attachments/965522043745501189/965978136401543248/pipa_tech_stack.jpg)
+![기술스택](https://user-images.githubusercontent.com/81524140/164345743-a94b6b10-149d-4527-a626-9439d88f7744.jpg)
