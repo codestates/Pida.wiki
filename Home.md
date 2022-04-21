@@ -3,7 +3,7 @@
 <br/><br/><br/>
 
 ## LOGO
-![image](https://user-images.githubusercontent.com/55533303/164128477-41025598-1f79-419e-b011-7a28ead108c7.png)
+![image](https://user-images.githubusercontent.com/55533303/164385854-1381c56e-d7d0-44fb-95a9-735b563d1345.png)
  <br/><br/><br/>
 
 ## ABOUT
