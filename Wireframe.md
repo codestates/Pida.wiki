@@ -8,13 +8,13 @@
 ![로그인](https://user-images.githubusercontent.com/55533303/164885689-5214a5ed-2560-43a2-a4ce-472040750f2b.png)
 
 # 메인 페이지
-![메인 페이지](https://user-images.githubusercontent.com/55533303/164885646-e7a1c1f3-ecfc-445d-8cb4-e86923fc0e4e.png)
+![메인 페이지](https://user-images.githubusercontent.com/55533303/164886014-bd13ae41-22ca-4846-9308-41fdc7a173e6.png)
 
 # 식물 추천 받기
 ![선택 시작 페이지](https://user-images.githubusercontent.com/55533303/164885741-c9c96a42-3fbc-4db8-8765-87210a419bae.png)
 ![선택1 (크기)](https://user-images.githubusercontent.com/55533303/164885745-36842cb3-e47f-45e3-8296-661254b264e2.png)
 ![선택2 (위치)](https://user-images.githubusercontent.com/55533303/164885746-ecb7589f-328a-4956-95d0-cf063a978f3c.png)
-![선택3 (꽃 유무)](https://user-images.githubusercontent.com/55533303/164885748-067c2851-c273-4df4-945e-e1155bf82dbd.png)
+![선택3 (종류)](https://user-images.githubusercontent.com/55533303/164886028-d3d95bb2-d366-4b49-b4ca-eda2a0c9090d.png)
 
 # 검색 결과 보기
 ![검색 결과 페이지](https://user-images.githubusercontent.com/55533303/164885709-16aa8cae-0e19-4586-bc47-892413c718fd.png)
