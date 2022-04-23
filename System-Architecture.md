@@ -1,1 +1,2 @@
-![image](https://user-images.githubusercontent.com/55533303/164181154-f38872c2-75a7-4085-ba71-f08f4f244e82.png)
+![아키텍처 다이어그램](https://user-images.githubusercontent.com/55533303/164873333-d3f0bb67-aae6-48a1-bed3-b0e0f6da6e8e.png)
+
