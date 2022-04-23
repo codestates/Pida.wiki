@@ -6,6 +6,7 @@
   - [Requirements](https://github.com/codestates/Pida/wiki/Requirements)
   - [DB Schema](https://github.com/codestates/Pida/wiki/DB-Schema)
   - [WireFrame](https://github.com/codestates/Pida/wiki/Wireframe)
+  - [Prototype](https://github.com/codestates/Pida/wiki/Prototype)
   - [API](https://app.swaggerhub.com/apis/suxxzzy/testAPI/1.0.0)
   - [System Architecture](https://github.com/codestates/Pida/wiki/System-Architecture)
 
