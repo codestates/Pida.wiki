@@ -164,7 +164,7 @@
 |스택    |버전    |
 |:--|:--|
 |axios|0.22.0|
-|eact|18.0.0|
+|react|18.0.0|
 |react-dom|18.0.0|
 |react-router-dom|5.3.0|
 |react-scripts|5.0.1|
