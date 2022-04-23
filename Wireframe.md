@@ -1,4 +1,5 @@
-[와이어프레임 링크]()
+[와이어프레임 링크](https://www.figma.com/file/gyp3D5qFkMHC5JsoR48XH3/Pida?node-id=0%3A1)
+
 # 회원가입
 ![회원가입](https://user-images.githubusercontent.com/55533303/164885686-66457346-14ab-447c-980c-5adcccf7be26.png)
 
