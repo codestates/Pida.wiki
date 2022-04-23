@@ -1,41 +1,47 @@
 [와이어프레임 링크]()
+# 회원가입
+![회원가입](https://user-images.githubusercontent.com/55533303/164885686-66457346-14ab-447c-980c-5adcccf7be26.png)
 
+
+# 로그인
+![로그인](https://user-images.githubusercontent.com/55533303/164885689-5214a5ed-2560-43a2-a4ce-472040750f2b.png)
 
 # 메인 페이지
 ![메인 페이지](https://user-images.githubusercontent.com/55533303/164885646-e7a1c1f3-ecfc-445d-8cb4-e86923fc0e4e.png)
 
-# 회원가입
-![회원가입]()
+# 식물 추천 받기
+![선택 시작 페이지](https://user-images.githubusercontent.com/55533303/164885741-c9c96a42-3fbc-4db8-8765-87210a419bae.png)
+![선택1 (크기)](https://user-images.githubusercontent.com/55533303/164885745-36842cb3-e47f-45e3-8296-661254b264e2.png)
+![선택2 (위치)](https://user-images.githubusercontent.com/55533303/164885746-ecb7589f-328a-4956-95d0-cf063a978f3c.png)
+![선택3 (꽃 유무)](https://user-images.githubusercontent.com/55533303/164885748-067c2851-c273-4df4-945e-e1155bf82dbd.png)
 
-# 로그인
-![로그인]()
+# 검색 결과 보기
+![검색 결과 페이지](https://user-images.githubusercontent.com/55533303/164885709-16aa8cae-0e19-4586-bc47-892413c718fd.png)
 
-# 로그인 후 홈 페이지
-![로그인 후 메인페이지]()
+# 식물 상세 보기
+![식물 상세 페이지](https://user-images.githubusercontent.com/55533303/164885718-e57f0483-49aa-439e-af82-458192924ddf.png)
 
-# 검색 결과 페이지
-![검색 결과 페이지]()
+# 글쓰기
+![image](https://user-images.githubusercontent.com/55533303/164885784-4fc959aa-799f-404c-9550-e51d8823fbd3.png)
 
-# 식물 상세 페이지
-![식물 상세페이지]()
+# 글 자세히 보기
+![인테리어 글 자세히 보기 (나)](https://user-images.githubusercontent.com/55533303/164885792-eab26230-96bc-41ff-bfbe-1cbd525ca517.png)
 
-# 사진 업로드 페이지
-![사진 업로드 페이지]()
+# 글 삭제
+![글 삭제 모달](https://user-images.githubusercontent.com/55533303/164885799-0ee44c95-d292-49bb-acb7-10e12492ed97.png)
 
-# 사진 크게 보기
-![사진 크게 보기]()
+# 마이페이지 - 업로드한 사진 모아보기
+![마이페이지 - 업로드한 사진](https://user-images.githubusercontent.com/55533303/164885830-26fdf203-be16-4c2c-80a0-f587fb2fb575.png)
 
-# 마이페이지 - 업로드 사진
-![마이페이지 - 업로드 사진]()
+# 마이페이지 - 좋아요 사진 모아보기
+![마이페이지 - 좋아요 사진](https://user-images.githubusercontent.com/55533303/164885844-246443a6-a852-4898-a4c7-a0c4d2a560ff.png)
 
-# 마이페이지 - 업로드 사진 삭제
-![마이페이지 - 업로드 사진 삭제]()
+# 마이페이지 - 닉네임 수정
+![마이페이지 - 닉네임 수정](https://user-images.githubusercontent.com/55533303/164885857-f710b2a4-b947-432e-baab-ee1b124164dc.png)
 
-# 마이페이지 - 좋아요 한 식물
-![마이페이지 - 좋아요 한 식물]()
+# 마이페이지 - 비밀버번호 수정
+![마이페이지 - 비밀번호 변경](https://user-images.githubusercontent.com/55533303/164885867-aaf1c5a1-3a4e-4381-98e9-731d6bd619be.png)
 
-# 마이페이지 - 회원 정보
-![마이페이지 - 회원정보]()
+# 마이페이지 - 회원 탈퇴
+![마이페이지 - 회원 탈퇴](https://user-images.githubusercontent.com/55533303/164885874-af2169d2-f731-481c-bc8a-6198dca24229.png)
 
-# 회원 탈퇴
-![회원 탈퇴]()
