@@ -155,6 +155,9 @@
 |aws-sdk|2.1125.0|
 |multer|1.4.4|
 |multer-s3|2.10.0|
+|nanoid|3.3.4|
+|ejs|3.1.7|
+|nodemailer|6.7.5|
 
 </div>
 </details>
