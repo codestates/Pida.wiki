@@ -152,6 +152,9 @@
 |prettier|2.6.2|
 |sequelize|6.19.0|
 |sequelize-cli|6.4.1|
+|aws-sdk|2.1125.0|
+|multer|1.4.4|
+|multer-s3|2.10.0|
 
 </div>
 </details>
