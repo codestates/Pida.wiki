@@ -137,7 +137,7 @@
 |:--|:--|
 |Node   |16.14.2    |
 |NPM    |8.5.0      |
-|axios  |0.26.1|
+|axios  |0.22.0|
 |bcrypt |5.0.1|
 |cookie-parser|1.4.4|
 |cors|2.8.5|
