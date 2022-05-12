@@ -157,6 +157,7 @@
 |nanoid|3.3.4|
 |ejs|3.1.7|
 |nodemailer|6.7.5|
+|emoji-regex|10.1.0|
 
 </div>
 </details>
