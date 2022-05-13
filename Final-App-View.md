@@ -3,7 +3,6 @@
 
 </details>
 <details>
-
   <summary>로그인</summary>
 
 ![로그인](https://user-images.githubusercontent.com/55533303/168306843-19addc98-5acb-4d45-b372-c27c16d38cb7.gif)
