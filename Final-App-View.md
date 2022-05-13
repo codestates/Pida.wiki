@@ -22,6 +22,8 @@
 <details>
   <summary>닉네임 변경, 비밀번호 변경, 회원 탈퇴</summary>
 </details>
+![닉네임 변경, 비밀번호 변경, 회원 탈퇴](https://user-images.githubusercontent.com/55533303/168306311-5f3e51ce-d213-4eb5-a493-f7d45a2bc27a.gif)
+
 
 <details>
   <summary>관리자 페이지: 식물 등록, 수정, 삭제</summary>
