@@ -1,6 +1,7 @@
 <details>
   <summary>회원가입</summary>
 
+![회원가입-](https://user-images.githubusercontent.com/55533303/168308072-b757a96f-39ef-433d-a593-640bf94e0d7d.gif)
 </details>
 
 <details>
