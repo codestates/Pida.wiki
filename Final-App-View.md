@@ -1,30 +1,32 @@
 <details>
   <summary>회원가입</summary>
-![회원가입-](https://user-images.githubusercontent.com/55533303/168306530-5757d928-1d8e-4c6d-93c4-d30011c6ce71.gif)
 
 </details>
 <details>
   <summary>로그인</summary>
+![로그인](https://user-images.githubusercontent.com/55533303/168306843-19addc98-5acb-4d45-b372-c27c16d38cb7.gif)
 </details>
 
 <details>
   <summary>플랜테리어 취향 찾기</summary>
+![플랜테리어 취향 찾기](https://user-images.githubusercontent.com/55533303/168306851-d3fc9cd9-3a87-4c3f-9db4-8f15a2afe8d4.gif)
 </details>
 <details>
   <summary>식물 상세페이지</summary>
 </details>
 <details>
   <summary>내 근처 꽃집 찾기</summary>
+![내 근처 꽃집 찾기](https://user-images.githubusercontent.com/55533303/168306861-8e014d42-a41b-4ec3-b16e-0eaf323a6dbd.gif)
 </details>
 
 <details>
   <summary>마이페이지</summary>
 </details>
-![마이페이지](https://cdn.discordapp.com/attachments/965522043745501189/974679597788594226/bb5a39bebd1bbdb1.gif)
+
 <details>
   <summary>닉네임 변경, 비밀번호 변경, 회원 탈퇴</summary>
 </details>
-![닉네임 변경, 비밀번호 변경, 회원 탈퇴](https://user-images.githubusercontent.com/55533303/168306311-5f3e51ce-d213-4eb5-a493-f7d45a2bc27a.gif)
+
 
 
 <details>
