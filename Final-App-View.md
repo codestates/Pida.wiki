@@ -25,5 +25,3 @@
 <details>
   <summary>마이페이지: 좋아요한 게시물 보기</summary>
 </details>
-
-![search](https://user-images.githubusercontent.com/81524140/168297642-364fcbb0-a9ca-4127-b71e-5f2560972db6.gif)
