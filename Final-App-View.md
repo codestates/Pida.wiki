@@ -1,7 +1,14 @@
 <details>
   <summary>회원가입</summary>
-
-![회원가입](https://user-images.githubusercontent.com/55533303/168298051-95035af9-8973-442e-ab20-6481e67daa4b.gif)
+</details>
+<details>
+  <summary>로그인</summary>
+</details>
+<details>
+  <summary>비밀번호 변경</summary>
+</details>
+<details>
+  <summary>회원탈퇴</summary>
 </details>
 <details>
   <summary>홈화면</summary>
