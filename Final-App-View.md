@@ -28,7 +28,13 @@
 </details>
 
 
+![식물상세페이지](https://user-images.githubusercontent.com/55533303/168307558-b7d181b4-552c-4125-b930-ab5b1094fbdd.gif)
+
+![글쓰기 댓글쓰기](https://user-images.githubusercontent.com/55533303/168307630-a4a120f1-7f64-47a6-bcc7-a3969c12a22c.gif)
+
+![남의글 좋아요 댓글](https://user-images.githubusercontent.com/55533303/168307541-6b537f10-e579-4b97-9aea-7ecaebb3e488.gif)
 
 <details>
   <summary>관리자 페이지: 식물 등록, 수정, 삭제</summary>
+
 </details>
