@@ -12,7 +12,7 @@
   <li>사진 업로드 기능 구현</li>
   <li>식물 데이터 관리자 기능 구현</li>
   <li>DB schema,table 작성</li>
-  <li>EC2, RDS 연동 및 배포</li>
+  <li>EC2, RDS 연동 및 https배포</li>
 </ul>
 </details>
 
