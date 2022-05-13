@@ -18,7 +18,8 @@
 <details>
   <summary>마이페이지</summary>
 ![마이페이지-](https://user-images.githubusercontent.com/55533303/168304696-9faf240a-0762-40c0-b748-df77b6ddce3c.gif)
-</details>
+마이페이지
+![마이페이지](https://user-images.githubusercontent.com/55533303/168304955-05308aed-c00d-4617-8003-64ca9acece59.gif)</details>
 <details>
   <summary>닉네임 변경, 비밀번호 변경, 회원 탈퇴</summary>
 </details>
