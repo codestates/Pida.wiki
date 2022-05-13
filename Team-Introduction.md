@@ -8,12 +8,11 @@
 <div>Position: Back-end</div>
 <div>Contributions: </div>
 <ul>
-  <li>DB schema,table 작성</li>
-  <li>EC2, RDS 연동 및 배포</li>
-  <li>회원 인증 관련 로직 작성</li>
+  <li>이메일 인증 관련 로직 작성</li>
   <li>사진 업로드 관련 로직 작성</li>
   <li>식물 데이터 관리자 페이지 로직 작성</li>
-
+  <li>DB schema,table 작성</li>
+  <li>EC2, RDS 연동 및 배포</li>
 </ul>
 </details>
 
