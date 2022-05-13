@@ -14,9 +14,6 @@
   <summary>회원탈퇴</summary>
 </details>
 <details>
-  <summary>홈화면</summary>
-</details>
-<details>
   <summary>전체 식물보기</summary>
 </details>
 <details>
