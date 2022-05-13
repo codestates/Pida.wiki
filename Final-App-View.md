@@ -5,6 +5,9 @@
   <summary>로그인</summary>
 </details>
 <details>
+  <summary>마이페이지</summary>
+</details>
+<details>
   <summary>비밀번호 변경</summary>
 </details>
 <details>
@@ -28,9 +31,7 @@
 <details>
   <summary>인테리어 게시글 상세보기</summary>
 </details>
-<details>
-  <summary>마이페이지</summary>
-</details>
+
 <details>
   <summary>관리자 페이지: 식물 등록, 수정, 삭제</summary>
 </details>
