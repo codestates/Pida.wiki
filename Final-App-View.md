@@ -27,3 +27,6 @@
 <details>
   <summary>마이페이지: 좋아요한 게시물 보기</summary>
 </details>
+<details>
+  <summary>관리자 페이지: 식물 등록, 수정, 삭제</summary>
+</details>
