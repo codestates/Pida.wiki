@@ -14,9 +14,6 @@
   <summary>회원탈퇴</summary>
 </details>
 <details>
-  <summary>전체 식물보기</summary>
-</details>
-<details>
   <summary>플랜테리어 취향 찾기 페이지</summary>
 </details>
 <details>
