@@ -18,7 +18,7 @@
 <details>
   <summary>마이페이지</summary>
 </details>
-
+![마이페이지](https://cdn.discordapp.com/attachments/965522043745501189/974679597788594226/bb5a39bebd1bbdb1.gif)
 <details>
   <summary>닉네임 변경, 비밀번호 변경, 회원 탈퇴</summary>
 </details>
