@@ -19,13 +19,7 @@
   <summary>마이페이지</summary>
 </details>
 <details>
-  <summary>닉네임 변경</summary>
-</details>
-<details>
-  <summary>비밀번호 변경</summary>
-</details>
-<details>
-  <summary>회원 탈퇴</summary>
+  <summary>닉네임 변경, 비밀번호 변경, 회원 탈퇴</summary>
 </details>
 
 <details>
