@@ -1,5 +1,5 @@
 # 프로젝트 소개
-[Pida 서비스 이용해 보기](https://pida.ga/)
+🌱[Pida 서비스 이용해 보기](https://pida.ga/)
 <br/><br/><br/>
 
 ## LOGO
