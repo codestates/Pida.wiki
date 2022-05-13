@@ -1,24 +1,21 @@
 <details>
   <summary>회원가입</summary>
 
-![회원가입-](https://user-images.githubusercontent.com/55533303/168308072-b757a96f-39ef-433d-a593-640bf94e0d7d.gif)</details>
-
-<details>
+![회원가입](https://user-images.githubusercontent.com/55533303/168308072-b757a96f-39ef-433d-a593-640bf94e0d7d.gif)</details><details>
   <summary>로그인</summary>
 
-![로그인](https://user-images.githubusercontent.com/55533303/168306843-19addc98-5acb-4d45-b372-c27c16d38cb7.gif)</details>
-
-<details>
+![로그인](https://user-images.githubusercontent.com/55533303/168309108-8a708354-4999-4225-a2f3-b7124785922c.gif)</details><details>
   <summary>플랜테리어 취향 찾기</summary>
 
-![플랜테리어 취향 찾기](https://user-images.githubusercontent.com/55533303/168306851-d3fc9cd9-3a87-4c3f-9db4-8f15a2afe8d4.gif)
-</details>
+![플랜테리어 취향 찾기](https://user-images.githubusercontent.com/55533303/168309179-df8bdecf-9682-4a1b-a624-801047bb8d0a.gif)</details>
 <details>
   <summary>식물 상세페이지</summary>
-</details>
+
+![식물 상세페이지](https://user-images.githubusercontent.com/55533303/168309302-d35fabf7-d328-43b0-b9ca-668329d71010.gif)</details>
 <details>
   <summary>내 근처 꽃집 찾기</summary>
-![내 근처 꽃집 찾기](https://user-images.githubusercontent.com/55533303/168306861-8e014d42-a41b-4ec3-b16e-0eaf323a6dbd.gif)
+![내 근처 꽃집 찾기](https://user-images.githubusercontent.com/55533303/168309409-f824bf98-305c-4d61-9b8c-cf8462f3b13c.gif)
+
 </details>
 
 <details>
