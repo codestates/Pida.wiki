@@ -9,7 +9,7 @@
 <div>Contributions: </div>
 <ul>
   <li>이메일 인증기능 구현</li>
-  <li>사진 업로드,수정,삭제 기능 구현</li>
+  <li>사진 CRUD 기능 구현</li>
   <li>식물 데이터 관리자 기능 구현</li>
   <li>DB schema,table 작성</li>
   <li>EC2, RDS 연동 및 https배포</li>
