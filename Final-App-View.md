@@ -37,4 +37,5 @@
 <details>
   <summary>관리자 페이지: 식물 등록, 수정, 삭제</summary>
 
+![관리자 페이지](https://user-images.githubusercontent.com/55533303/168312724-c499efee-721d-4fc5-b608-db5414320b68.gif)
 </details>
