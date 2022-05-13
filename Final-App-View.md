@@ -1,4 +1,7 @@
 <details>
+  <summary>회원가입</summary>
+</details>
+<details>
   <summary>홈화면</summary>
 </details>
 <details>
