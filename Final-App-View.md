@@ -29,9 +29,5 @@
   <summary>식물상세페이지</summary>
 </details>
 <details>
-  <summary>인테리어 게시글 상세보기</summary>
-</details>
-
-<details>
   <summary>관리자 페이지: 식물 등록, 수정, 삭제</summary>
 </details>
