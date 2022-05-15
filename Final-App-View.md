@@ -24,7 +24,7 @@
 
 <details><summary>내 근처 꽃집 찾기</summary>
 
-![주변 꽃집 찾기](https://user-images.githubusercontent.com/55533303/168473393-7344446a-5fb3-4085-953d-0f2956354b84.gif)</details>
+![내 주변 꽃집 찾기](https://user-images.githubusercontent.com/55533303/168474264-f6c16fab-0a68-4c23-99bc-ba01172fcf4f.gif)</details>
 
 <details><summary>마이페이지</summary>
 
