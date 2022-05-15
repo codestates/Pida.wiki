@@ -1,3 +1,7 @@
+<details><summary>메인페이지</summary>
+
+![메인페이지](https://user-images.githubusercontent.com/55533303/168474299-cdc79231-aeee-4689-ad61-ac72dddd8adb.gif)</details>
+
 <details><summary>회원가입</summary>
 
 ![회원가입](https://user-images.githubusercontent.com/55533303/168308072-b757a96f-39ef-433d-a593-640bf94e0d7d.gif)</details>
