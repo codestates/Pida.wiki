@@ -143,6 +143,7 @@
 |cors|2.8.5|
 |dotenv|16.0.0|
 |express|4.18.0|
+|pm2|5.2.0|
 |helmet|5.0.2|
 |jsonwebtoken|8.5.1|
 |morgan|1.9.1|
