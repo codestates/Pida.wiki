@@ -55,8 +55,13 @@
 
 <div>Position: Front-end </div>
 <div>Contributions: </div>
-<ul>
-  <li></li>
+<ul> 
+  <li>클라이언트 배포, 도메인 구매 및 Cloud-Front 설정</li>
+  <li>로그인 및 회원가입</li> 
+    - 유효성 검사 <br/>
+    - 소셜 로그인 리다이렉트
+  <li>이미지 업로드</li>
+    - 이미지 선택 시 미리보기 구현
 </ul>
 </details>
 
