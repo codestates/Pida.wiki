@@ -25,10 +25,10 @@
 <div>Contributions: </div>
 <ul>
   <li>DB schema,table 작성</li>
-  <li>EC2, RDS 연동 및 배포</li>
   <li>전체 검색 기능 구현</li>
   <li>유저 CRUD 및 OAuth2.0 을 통한 소셜 로그인 기능 구현</li>
   <li>이메일 인증 기능 구현</li>
+  <li>EC2, RDS 연동 및 배포</li>
 </ul>
 </details>
 
