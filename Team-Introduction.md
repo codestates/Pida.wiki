@@ -13,7 +13,7 @@
   <li>식물 데이터 관리자 기능 구현</li>
   <li>DB schema,table 작성</li>
   <li>EC2, RDS 연동 및 https배포</li>
-  <li>프론트엔드 서포트</li>
+  <li>프론트엔드 서포트: 사용자 주변 꽃집찾기 기능</li>
 </ul>
 </details>
 
