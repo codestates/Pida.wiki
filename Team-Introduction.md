@@ -56,11 +56,11 @@
 <div>Position: Front-end </div>
 <div>Contributions: </div>
 <ul> 
-  <li>이미지 업로드, 미리보기 구현</li>
   <li>반응형 웹 구현</li>
   <li>주변 꽃집 찾기 구현</li>
+  <li>소셜 로그인 리다이렉트</li> 
   <li>클라이언트 배포, 도메인 구매 및 Cloud-Front 설정</li>
+  <li>이미지 업로드, 미리보기 구현</li>
   <li>식물 추천을 위한 조건 고르기 구현</li>
   <li>게시글, 댓글, 식물데이터 CRUD</li> 
-  <li>소셜 로그인 리다이렉트</li> 
 </details>
