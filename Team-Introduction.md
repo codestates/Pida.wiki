@@ -41,10 +41,10 @@
 <div>Position: Front-end </div>
 <div>Contributions: </div>
 <ul>
-  <li>반응형 웹 기능 구현</li>
- <ul>
-<li> dkdkdkdk </li>
-</ul>
+  <li>반응형 웹 구현</li>
+  <ul>
+    <li>css media 키워드를 활용한 반응형 구현</li>
+  </ul>
   <li>좋아요 기능 구현</li>
   <li>게시글 CRUD</li>
   <li>UI /UX 디자인</li>
@@ -61,10 +61,25 @@
 <div>Contributions: </div>
 <ul> 
   <li>반응형 웹 구현</li>
+  <ul>
+    <li>grid를 활용해 화면 크기에 따라 게시물 정렬</li>
+  </ul>
   <li>주변 꽃집 찾기 구현</li>
-  <li>소셜 로그인 리다이렉트</li> 
+  <ul>
+    <li>KakaoMap API를 활용해 현재 위치 기준 주변 꽃집 키워드로 검색</li>
+    <li>CustomOverlayMap을 활용해 마커 꾸미기</li>
+  </ul>
+  <li>소셜 로그인</li>
+  <ul>
+    <li>Github, Kakao 리다이렉트 구현</li>
+  </ul>
   <li>클라이언트 배포, 도메인 구매 및 Cloud-Front 설정</li>
   <li>이미지 업로드, 미리보기 구현</li>
   <li>식물 추천을 위한 조건 고르기 구현</li>
   <li>게시글, 댓글, 식물데이터 CRUD</li> 
+  <li>유저 CRUD</li> 
+    <ul>
+      <li>닉네임, 비밀번호에 대한 유효성 검사로 상황에 맞는 메세지 보여주기</li>
+    </ul>
+</ul>
 </details>
