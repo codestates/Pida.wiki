@@ -73,7 +73,11 @@
   <ul>
     <li>Github, Kakao 리다이렉트 구현</li>
   </ul>
-  <li>클라이언트 배포, 도메인 구매 및 Cloud-Front 설정</li>
+  <li>배포</li>
+  <ul>
+    <li>S3로 클라이언트 배포</li>
+    <li>도메인 구매 및 Cloud-Front 설정</li>
+  </ul>
   <li>이미지 업로드, 미리보기 구현</li>
   <li>식물 추천을 위한 조건 고르기 구현</li>
   <li>게시글, 댓글, 식물데이터 CRUD</li> 
