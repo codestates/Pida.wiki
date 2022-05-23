@@ -46,8 +46,9 @@
     <li>css media 키워드를 활용한 반응형 구현</li>
     <li>모바일 환경에서도 사용 가능하도록 구현</li>
   </ul>
-  <li>좋아요 기능 구현</li>
-  <li>게시글 CRUD</li>
+  <li>좋아요 누르기/취소 기능 구현</li>
+  <li>인테리어 상세보기 CRUD</li>
+  <li>댓글 CRD</li>
   <li>UI /UX 디자인</li>
  <ul>
     <li>figma로 만든 와이어프레임을 기반으로 flex사용</li>
