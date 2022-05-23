@@ -42,6 +42,9 @@
 <div>Contributions: </div>
 <ul>
   <li>반응형 웹 기능 구현</li>
+ <ul>
+<li> dkdkdkdk </li>
+</ul>
   <li>좋아요 기능 구현</li>
   <li>게시글 CRUD</li>
   <li>UI /UX 디자인</li>
