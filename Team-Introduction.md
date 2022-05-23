@@ -88,7 +88,8 @@
       <li>FileReader 객체를 이용해 이미지 선택 시 미리보기 구현</li>
       <li>FormData 객체를 이용해 이미지 서버로 전달</li>
     </ul>
-  <li>댓글, 식물데이터 CRUD</li> 
+  <li>댓글, 식물데이터 CRUD</li>
+  <li>모달</li>
   <li>식물 추천 기능구현</li>
     <ul>
       <li>삼항 연산자로 조건 클릭 시 페이지 변화</li>
