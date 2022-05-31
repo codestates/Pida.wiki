@@ -1,2 +1,1 @@
-![아키텍처 다이어그램](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/d62ba78b-e492-43d4-9563-e10a4fcab861/Flowchart.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220513%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220513T145814Z&X-Amz-Expires=86400&X-Amz-Signature=9c9ada8bba7a92b78144242ca00ef1a2ced6be6a2496c5227b05c8a311d1290e&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Flowchart.jpg%22&x-id=GetObject)
-
+![아키텍처 다이어그램](https://user-images.githubusercontent.com/81524140/171100418-528c3ffe-f61d-4ecc-8ab3-cc35d14c63d3.png)
