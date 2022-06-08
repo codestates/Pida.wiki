@@ -1,8 +1,6 @@
-[pida schema source code](https://dbdiagram.io/d/62289fcc61d06e6eadceb798)
+[schema source code](https://dbdiagram.io/d/62a01d0e54ce2635277ec899)
 
-#28
-
-![pida_schema27](https://velog.velcdn.com/images/suxxzzy/post/420a32d2-aac0-4d96-b765-a141de24c91e/image.png)
+![schema](https://velog.velcdn.com/images/suxxzzy/post/c1e5820f-89b7-407f-8d39-49212da51392/image.png)
 
 
 
