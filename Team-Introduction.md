@@ -46,8 +46,12 @@
     <li>css media 키워드를 활용해 모바일 환경에서도 사용 가능하도록 구현</li>
   </ul>
   <li>좋아요 누르기/취소 기능 구현</li>
-  <li>인테리어 상세보기 CRUD</li>
-  <li>댓글 CRD</li>
+<li>게시글, 댓글, 식물 데이터 CRUD</li>
+    <ul>
+      <li>FileReader 객체를 이용해 이미지 선택 시 미리보기 구현</li>
+      <li>FormData 객체를 이용해 이미지 서버로 전달</li>
+      <li>작성자, 관리자에게만 수정, 삭제 버튼이 보이도록 구현</li>
+    </ul>
   <li>UI /UX 디자인</li>
  <ul>
     <li>figma로 만든 와이어프레임을 기반으로 flex사용</li>
@@ -68,12 +72,6 @@
   <li>반응형 웹 구현</li>
     <ul>
       <li>grid를 활용해 화면 크기에 따라 게시물 정렬</li>
-    </ul>
-  <li>게시글, 댓글, 식물 데이터 CRUD</li>
-    <ul>
-      <li>FileReader 객체를 이용해 이미지 선택 시 미리보기 구현</li>
-      <li>FormData 객체를 이용해 이미지 서버로 전달</li>
-      <li>작성자, 관리자에게만 수정, 삭제 버튼이 보이도록 구현</li>
     </ul>
   <li>유저 CRUD</li> 
     <ul>
